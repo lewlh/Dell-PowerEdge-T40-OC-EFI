@@ -1,0 +1,8 @@
+.DS_Store
+._*
+*.log
+opencore-*.txt
+*备份*.plist
+*-backup-*.plist
+*.bak*
+ORIG-BOOT/
